@@ -1,0 +1,7 @@
+li{
+    color: brown;
+}
+ul li{
+    color: aqua;
+    /* display: inline; */
+}
